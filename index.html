@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Drop your best roast! The ultimate community roasting database.">
+    <meta property="og:title" content="Roast Database">
+    <meta property="og:description" content="Drop your best roast on the guy.">
+    <meta property="og:image" content="IMG_20260414_135020.jpg">
+    <title>Roast Database</title>
+    <link rel="stylesheet" href="css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- The Guy -->
+        <div class="guy-container">
+            <img src="IMG_20260414_135020.jpg" alt="The Guy" id="guy-img" onerror="this.src='https://placehold.co/400x500/1a1a1a/FFF?text=The+Guy\n(Place+guy.jpg+here)'">
+        </div>
+
+        <!-- The Roast Form -->
+        <div class="form-container">
+            <input type="text" id="roast-name" placeholder="Your name...">
+            <input type="text" id="roast-text" placeholder="Drop your roast...">
+            <button id="post-btn">Post 🔥</button>
+        </div>
+
+        <!-- The Roasts -->
+        <div id="roasts-container">
+            <!-- Roasts will be injected here -->
+        </div>
+    </div>
+    
+    <script src="siu.js"></script>
+</body>
+</html>
